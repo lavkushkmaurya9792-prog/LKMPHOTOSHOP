@@ -1,0 +1,17 @@
+{
+  "name": "photo-mate-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dist": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.photomate.desktop",
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    }
+  }
+}
